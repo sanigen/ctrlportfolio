@@ -1,0 +1,13 @@
+.process-toc{position:fixed;z-index:12;left:24px;top:132px;width:176px;color:var(--muted);font-size:14px;line-height:1.5}
+.process-toc[hidden]{display:none}
+.process-toc summary{list-style:none;color:var(--amber);font-size:13px;letter-spacing:.06em;padding:0 0 16px;cursor:pointer}
+.process-toc summary::-webkit-details-marker{display:none}
+.process-toc nav{display:block;padding:0;min-width:0}
+.process-toc ol{list-style:none;padding:0;margin:0;border-left:1px solid var(--line);max-height:calc(100dvh - 220px);overflow-y:auto;overscroll-behavior:contain}
+.process-toc li{margin:0;padding:0}
+.process-toc a{display:block;padding:10px 12px;margin-left:-1px;border:0;border-left:2px solid transparent;border-radius:0;font-size:14px;font-weight:400;letter-spacing:0;color:var(--muted);line-height:1.55;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-decoration:none}
+.process-toc a[aria-current],.process-toc a:hover{background:rgba(240,163,32,.06);border-color:var(--amber);color:var(--amber);box-shadow:none}
+.process-toc a:focus-visible,.process-toc summary:focus-visible{outline:2px solid var(--amber);outline-offset:3px}
+@media(min-width:1280px){.detail-page.has-process-toc>.detail-wrap{width:min(calc(100% - 260px),1500px);margin-left:230px;margin-right:30px}.process-toc summary{pointer-events:none}.process-toc:not([open])>nav{display:block}}
+@media(min-width:2000px){.detail-page.has-process-toc>.detail-wrap{margin-left:auto;margin-right:auto}.process-toc{left:max(24px,calc((100vw - 1500px)/2 - 204px))}}
+@media(max-width:1279px){.process-toc{left:4%;top:82px;width:auto;max-width:calc(100vw - 8%);background:rgba(15,15,15,.96);border:1px solid var(--line);border-radius:4px;box-shadow:0 8px 24px #0005}.process-toc summary{padding:9px 13px;font-size:14px;letter-spacing:0}.process-toc summary::after{content:'＋';margin-left:20px}.process-toc[open] summary::after{content:'−'}.process-toc[open]{width:280px}.process-toc ol{max-height:55dvh;margin:0 10px 12px}.process-toc a{padding:11px 12px}.detail-page.has-process-toc .detail-intro{padding-top:86px}.detail-page.has-process-toc .qc-detail-header{padding-top:70px}}

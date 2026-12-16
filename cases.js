@@ -25,17 +25,17 @@ window.caseStudies = {
   kaiju: {
     index: 1, tools:'Nuke · Photoshop',
     meta: {
-      ko:{title:'안개 속 괴수',role:'매트페인팅 · 컴포지팅',time:'약 한 달',intro:'코즈믹 호러를 떠올리며 거대한 나무 괴수가 등장하는 장면을 만들었습니다. 괴수는 클링 2.0으로 제작했고, 배경은 실사 사진들을 분리해 새로 구성했습니다. 안개와 초점으로 괴수와 주변 공간의 거리감을 표현했습니다.',chapters:[
+      ko:{title:'안개 속 괴수',role:'매트페인팅 · 컴포지팅',time:'약 한 달',intro:'코즈믹 호러를 떠올리며 거대한 나무 괴수가 등장하는 장면을 만들었습니다. 괴수는 생성형 AI를 사용해 제작했고, 배경은 실사 사진들을 분리해 새로 구성했습니다. 안개와 초점으로 괴수와 주변 공간의 거리감을 표현했습니다.',chapters:[
         ['배경을 공간으로 구성','사진에서 가져온 나무, 숲, 건물, 하늘과 전경의 풀을 분리해 배치했습니다. 3D 뷰에서는 요소들이 서로 다른 깊이에 놓인 구성을 볼 수 있습니다. 두 번째 영상은 괴수와 최종 포그·컬러링을 넣기 전 배경입니다.'],
         ['괴수의 형태 변화','초기 이미지에서 나무 형태의 괴수로 발전해 최종 장면에 배치하기까지의 과정입니다. 최초 컨셉과 괴수 디테일을 정한 뒤 움직임을 시험하고, 형태와 배경을 발전시켰습니다.'],
         ['움직임과 인공 뎁스','괴수를 배경에 합성한 화면과 별도로 만든 흑백 뎁스 자료를 나란히 보여줍니다. 인공 뎁스로 초점을 조정했습니다.'],
         ['안개와 최종 합성','전경·중경·배경 사이에 안개를 더해 요소 간의 거리를 만들고 괴수의 크기를 강조했습니다. 완성 영상은 상단에서, 단계별 변화는 아래 브레이크다운에서 볼 수 있습니다.']]},
-      en:{title:'Kaiju in the Mist',role:'Matte Painting · Compositing',time:'About one month',intro:'I built a scene around a giant tree creature inspired by cosmic horror. The creature was created with Kling 2.0; I assembled a new environment from separate photographic elements. Fog and focus establish the distance between the creature and its surroundings.',chapters:[
+      en:{title:'Kaiju in the Mist',role:'Matte Painting · Compositing',time:'About one month',intro:'I built a scene around a giant tree creature inspired by cosmic horror. The creature was created using generative AI; I assembled a new environment from separate photographic elements. Fog and focus establish the distance between the creature and its surroundings.',chapters:[
         ['Building the environment','I separated and placed trees, forest, buildings, sky, and foreground grass from photographs. The 3D view shows the elements at different depths. The second clip shows the background before the creature, final fog, and color treatment.'],
         ['Creature development','After the initial concept and creature details, I tested its movement, then developed its form and environment.'],
         ['Movement and artificial depth','The scene composite before depth treatment and the separate grayscale depth pass appear side by side. I used the pass to adjust focus.'],
         ['Fog and final composite','I layered fog among the foreground, middle ground, and background to establish distance and emphasize the creature’s scale. The final film is above and the breakdown is below.']]},
-      ja:{title:'霧の中の怪獣',role:'マットペイント・コンポジット',time:'約1か月',intro:'コズミックホラーをイメージし、巨大な木の怪獣が現れるシーンを制作しました。怪獣はKling 2.0で制作し、背景は実写写真の素材を分けて組み立てました。霧とピントで周囲との距離感を表現しました。',chapters:[
+      ja:{title:'霧の中の怪獣',role:'マットペイント・コンポジット',time:'約1か月',intro:'コズミックホラーをイメージし、巨大な木の怪獣が現れるシーンを制作しました。怪獣は生成AIを使用して制作し、背景は実写写真の素材を分けて組み立てました。霧とピントで周囲との距離感を表現しました。',chapters:[
         ['背景を空間として組み立てる','写真から木、森、建物、空、前景の草を分けて配置しました。3Dビューでは異なる奥行きに置いた構成が見られます。2本目は怪獣と最終的な霧・色調整を加える前の背景です。'],
         ['怪獣の形の変化','初期イメージから木の怪獣へ形を発展させ、シーンに配置するまでの過程です。最初のコンセプトと怪獣のディテールを決め、動きを試した後、形と背景を発展させました。'],
         ['動きと人工デプス','グリーンバックの怪獣を合成し、別に作った白黒のデプス素材でピントを調整しました。デプス処理前の合成画面と白黒のデプス素材を並べています。'],
@@ -55,23 +55,23 @@ window.caseStudies = {
         ['사용한 소스와 풍경 재구성','서로 다른 성 사진에서 탑과 성벽을 분리하고, 인물·천막·열기구·양·나무통을 더했습니다. 원래 성터와 이어지도록 크기와 위치를 조정했습니다.'],
         ['포토샵 덩굴 합성','왼쪽 성과 중앙 탑에 덩굴을 포토샵으로 따로 합성했습니다. 왼쪽은 원본 사진과 덩굴을 더해 분리한 성 소스를, 중앙은 촬영 장면에서 탑에 덩굴을 입히기 전후를 보여줍니다. 원래 건물에 있던 덩굴이 아닙니다.'],
         ['움직이는 영상에 맞추기','추가한 성과 주변 요소가 촬영 영상의 움직임을 따라가도록 트래킹하고 위치와 원근을 조정했습니다. 아래 화면은 합성과 1차 그레이딩을 마쳤지만 회화 필터는 넣기 전 단계입니다.'],
-        ['회화풍 마무리','첨부한 그림을 Nuke StyleTransfer의 스타일 이미지로 사용했습니다. 변환된 결과를 원래 영상과 섞고 색조와 그레인을 조정했습니다. 적용 전·후 스틸을 드래그해 비교할 수 있습니다.']]},
+        ['회화풍 마무리','첨부한 그림을 바탕으로 영상과 섞고 그레인을 조정했습니다. 적용 전 후 스틸을 드래그해 비교할 수 있습니다.']]},
       en:{title:'Castle Matte Painting',role:'Matte Painting · Compositing',time:'About 10 days',intro:'I transformed castle ruins at a tourist site into a medieval setting. I cut architectural elements from several castle images, rebuilt the surroundings and sky, matched the moving shot, and applied a painterly style.',chapters:[
         ['Sources and environment','I assembled towers and walls from different castle photos, then added people, tents, a hot-air balloon, a sheep, and a barrel. I adjusted their scale and placement against the original ruins.'],
         ['Adding ivy in Photoshop','I composited ivy onto the left castle and central tower separately in Photoshop. The pairs show the left castle photograph and extracted element with ivy, then the central tower before and after the ivy treatment in the shot. The ivy was added for this work.'],
         ['Matching the moving shot','I tracked the shot and adjusted the placement and perspective of the architecture and environment as the footage moved. This frame is after the first grade but before the painterly treatment.'],
-        ['Painterly finish','I used the painting as the style input for Nuke StyleTransfer. I mixed the transfer with the original shot to add its color and texture, then adjusted hue and grain. Drag the image to compare stills before and after the treatment.']]},
+        ['Painterly finish','I blended the footage using the supplied painting as a reference and adjusted the grain. Drag to compare stills before and after the treatment.']]},
       ja:{title:'城のマットペイント',role:'マットペイント・コンポジット',time:'約10日',intro:'観光地の城跡を中世の風景に変えた作品です。複数の城の画像から塔や城壁を切り出し、空と周辺環境を加えました。動く映像に合わせた後、絵画のスタイルを適用しました。',chapters:[
         ['使用した素材と風景の再構成','複数の城の写真から塔や城壁を切り出し、人物・テント・気球・羊・樽を加えました。元の城跡につながるよう大きさと位置を調整しました。'],
         ['Photoshopで蔦を合成','左側の城と中央の塔には、Photoshopでそれぞれ蔦を合成しました。左側は元の写真と蔦を加えた切り抜き素材、中央は撮影したシーン内の塔に蔦を加える前後を示しています。元の建物に生えていた蔦ではありません。'],
         ['動く映像に合わせる','追加した城や周囲の素材をトラッキングし、位置と遠近感を調整しました。この画面は合成と最初の色調整を終え、絵画風の処理を加える前の段階です。'],
-        ['絵画風の仕上げ','この絵をNukeのStyleTransferのスタイル画像として使用しました。変換結果を元の映像と混ぜて色と質感を加え、色相とグレインを調整しました。画像をドラッグして適用前後を比較できます。']]}
+        ['絵画風の仕上げ','添付の絵をもとに映像を混ぜ合わせ、グレインを調整しました。画像をドラッグして適用前後の静止画を比較できます。']]}
     },
     media:[
       [['assets/castle-source-left.jpg','왼쪽 성 소스','Left castle source','左側の城素材'],['assets/castle-source-main.jpg','성벽과 탑 소스','Walls and towers','城壁と塔の素材'],['assets/castle-source-far.jpg','먼 성 소스','Distant castle','遠景の城素材'],['assets/castle-source-people.jpg','축제 인물','Festival people','祭りの人物'],['assets/castle-source-balloon.jpg','열기구','Hot-air balloon','気球'],['assets/castle-source-tents.jpg','천막과 인물','Tents and people','テントと人物'],['assets/castle-source-sheep.jpg','양','Sheep','羊'],['assets/castle-source-barrel.jpg','나무통','Barrel','樽']],
       [['assets/castle-ivy-left-before.jpg','왼쪽 성 · 원본 사진','Left castle · source photo','左側の城 · 元写真'],['assets/castle-ivy-left-after.png','왼쪽 성 · 덩굴 합성 소스','Left castle · ivy composite','左側の城 · 蔦の合成素材'],['assets/castle-ivy-tower-before.png','중앙 탑 · 덩굴 합성 전','Central tower · before ivy','中央の塔 · 蔦の合成前'],['assets/castle-ivy-tower-after-user.png','중앙 탑 · 덩굴 합성 후','Central tower · after ivy','中央の塔 · 蔦の合成後']],
       [['assets/804239bbebc42a77d25cd85f.mp4','원본 촬영 영상','Original footage','元映像'],['assets/castle-prestyle.jpg','회화 필터 적용 전 그레이딩','Graded composite before style','絵画処理前の合成']],
-      [['assets/castle-style-ref.jpg','StyleTransfer에 사용한 그림','Painting used for StyleTransfer','StyleTransferに使った絵']]
+      [['assets/castle-style-ref.jpg','참고 그림','Reference painting','参考にした絵']]
     ]
   },
   rope: {
